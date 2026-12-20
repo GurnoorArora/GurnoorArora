@@ -1,17 +1,10 @@
-![Gurnoor Arora — Backend systems, open source, and data structures and algorithms](assets/skyline.svg)
+![Gurnoor Arora — a neon train crosses the city at dusk](assets/night-train.svg)
 
-I like figuring out what happens between a request and a response. Lately that’s meant tracing retries in a workflow engine, debugging FHIR transactions, and building proxies from scratch.
+I build things to figure out how they work. So far, that’s taken me from writing a Redis server in JavaScript to testing what happens when a workflow retries.
 
-[![Profile views](https://komarev.com/ghpvc/?username=GurnoorArora&color=167b83&style=flat-square&label=PROFILE+VIEWS)](https://github.com/antonkomarev/github-profile-views-counter) &nbsp; [**Pull requests ↗**](https://github.com/pulls?q=is%3Apr+author%3AGurnoorArora+is%3Apublic) &nbsp; [**Repositories ↗**](https://github.com/GurnoorArora?tab=repositories)
+You can find my work in [Apache Pekko](https://github.com/apache/pekko/pull/4503), [Dagu](https://github.com/dagucloud/dagu/pull/5235), [ClickHouse](https://github.com/ClickHouse/ClickHouse/pull/142861), and [OHS Foundation’s FHIR Gateway](https://github.com/ohs-foundation/fhir-gateway/pull/646).
 
-## Open source
-
-| Organization | What I worked on | Pull request |
-| :--- | :--- | :--- |
-| [Apache Software Foundation](https://github.com/apache) | Fixed duplicate matching in Pekko’s TestKit. | [Pekko #4503](https://github.com/apache/pekko/pull/4503) · **Merged** |
-| [Dagu](https://github.com/dagucloud) | Isolated captured output between retries of a workflow step. | [Dagu #5235](https://github.com/dagucloud/dagu/pull/5235) · **Merged** |
-| [ClickHouse](https://github.com/ClickHouse) | Fixed serialization of nullable Protobuf scalar defaults. | [ClickHouse #142861](https://github.com/ClickHouse/ClickHouse/pull/142861) · **Open** |
-| [OHS Foundation](https://github.com/ohs-foundation) | Resolved temporary patient references before writing FHIR audit events. | [FHIR Gateway #646](https://github.com/ohs-foundation/fhir-gateway/pull/646) · **Open** |
+[![Profile views](https://komarev.com/ghpvc/?username=GurnoorArora&color=167b83&style=flat-square&label=PROFILE+VIEWS)](https://github.com/antonkomarev/github-profile-views-counter) &nbsp; [**Browse my repositories ↗**](https://github.com/GurnoorArora?tab=repositories)
 
 ## Projects
 

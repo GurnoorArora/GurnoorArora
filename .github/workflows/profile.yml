@@ -6,7 +6,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: read
 
 jobs:
   refresh:
@@ -20,10 +19,10 @@ jobs:
         run: python3 .github/refresh.py
       - name: Publish changes
         run: |
-          git add README.md assets/activity.svg
+          git add assets/activity.svg
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m "Refresh public activity and pull request statuses"
+            git commit -m "Refresh public activity"
             git push
           fi

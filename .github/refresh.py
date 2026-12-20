@@ -1,7 +1,6 @@
-"""Render public GitHub statistics and refresh the four featured PR states."""
+"""Render public GitHub statistics."""
 import calendar
 import json
-import re
 import subprocess
 from collections import Counter
 from html import escape
@@ -89,16 +88,5 @@ def render(weeks, languages, repo_count, commits):
     return "\n".join(svg + ["</g></svg>", ""])
 
 
-def update_state(match):
-    repo, number = match.groups()
-    pr = api(f"repos/{repo}/pulls/{number}")
-    state = "Merged" if pr["merged"] else pr["state"].capitalize()
-    return f"https://github.com/{repo}/pull/{number}) · **{state}**"
-
-
 if __name__ == "__main__":
-    readme = Path("README.md")
-    text = re.sub(r"https://github.com/([\w.-]+/[\w.-]+)/pull/(\d+)\) · \*\*\w+\*\*",
-                  update_state, readme.read_text(encoding="utf8"))
     Path("assets/activity.svg").write_text(render(*activity()), encoding="utf8", newline="\n")
-    readme.write_text(text, encoding="utf8", newline="\n")
